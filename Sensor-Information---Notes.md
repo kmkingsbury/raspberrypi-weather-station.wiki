@@ -35,7 +35,7 @@
 * A0 will be an analogue voltage output. Use an ADC to make use of the raw reading.
 
 
-##Sunfounder MQ-2 Gas Sensor Module
+## Sunfounder MQ-2 Gas Sensor Module
 * The Analog Smoke/LPG/CO Gas Sensor (MQ - 2) module utilizes an MQ-2 as the sensitive component and has a protection resistor and a potentiometer on board.
 * The MQ-2 gas sensor is sensitive to LPG, i-butane, propane, methane, alcohol, Hydrogen and smoke.
 * V to Pi 5V, 
@@ -49,7 +49,7 @@ vG to a Pi ground.
 * 0.011" of rain that are collected. 
 * The anemometer (wind speed meter) encodes the wind speed by simply closing a switch which each rotation. A wind speed of 1.492 MPH produces a switch closure once per second.
 
-###Rain Gauge: 
+### Rain Gauge: 
 * 4 (pin or gnd) & 5 (opposite gnd or pin) on one cable.
 * Green (pin 3) (pos) & Orange White (pin 6) (neg) = Dir
 * Speed: 4 (pin or gnd) & 5 (opposite gnd or pin)
